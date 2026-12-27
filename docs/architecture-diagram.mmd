@@ -1,0 +1,12 @@
+flowchart TB
+  DEV["Developer commit / pull request"] --> TRIG["CI workflow trigger"]
+  TRIG --> LINT["Lint and static checks"]
+  LINT --> TEST["Unit tests"]
+  TEST --> BUILD["Build artifact / container"]
+  BUILD --> SCAN["Dependency and image scan"]
+  SCAN --> ART["Versioned artifact"]
+  ART --> APPROVE["Environment approval"]
+  APPROVE --> DEPLOY["Deploy to test environment"]
+  DEPLOY --> SMOKE["Smoke tests and health checks"]
+  SMOKE --> RELEASE["Release promotion"]
+  SMOKE --> ROLLBACK["Rollback procedure"]
