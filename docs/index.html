@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CI/CD Pipeline Automation | Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#142337;--line:#2a4059;--text:#eef6ff;--muted:#afc0d3;--accent:#70c9d4}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#263d4a 0,transparent 43%),var(--bg);color:var(--text);font:16px/1.65 system-ui,sans-serif}a{color:var(--accent)}main{max-width:1040px;margin:auto;padding:38px 22px 70px}.hero{padding:52px 0 30px}.eyebrow{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:.8rem}h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.08;margin:12px 0}.lead,.muted{color:var(--muted)}.notice,.card,pre{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel)}.notice{border-left:4px solid var(--accent)}section{margin:36px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:5px 12px;margin:5px;color:var(--muted)}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#080e19}footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted)}
+</style></head><body><main>
+<header class="hero"><div class="eyebrow">DevOps · Release Engineering · Automation</div><h1>CI/CD Pipeline Automation</h1><p class="lead">A practical delivery pipeline for automated quality checks, build artifacts, security scanning, controlled deployment approvals and rollback planning.</p><div><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span><span class="tag">Testing</span><span class="tag">Artifacts</span><span class="tag">Deployment gates</span></div></header>
+<div class="notice"><strong>Project status:</strong> Starter workflow and documentation are present. No production deployment or successful release is claimed.</div>
+<section><h2>Project overview</h2><div class="grid"><article class="card"><h3>Continuous integration</h3><p class="muted">Validate changes with repeatable linting, tests and build steps.</p></article><article class="card"><h3>Supply-chain checks</h3><p class="muted">Scan dependencies and images, and retain traceable build artifacts.</p></article><article class="card"><h3>Controlled delivery</h3><p class="muted">Use protected environments, approvals, smoke tests and rollback planning.</p></article></div></section>
+<section><h2>Reference architecture</h2><p class="muted">Editable diagram source: <a href="architecture-diagram.mmd">architecture-diagram.mmd</a>.</p><pre>Commit / Pull Request → Lint → Tests → Build → Security Scan
+                                      ↓
+                            Versioned Artifact
+                                      ↓
+                       Approval → Test Deployment
+                                      ↓
+                         Smoke Test → Release
+                                      ↓
+                              Rollback Plan</pre></section>
+<section><h2>Implementation roadmap</h2><ol><li>Add application source and automated tests.</li><li>Configure least-privilege CI workflow.</li><li>Add lint, test, build and scan stages.</li><li>Protect deployment environments and require approvals.</li><li>Test rollback and document release evidence.</li></ol></section>
+<section><h2>Project files</h2><p><a href="../">Repository home</a> · <a href="implementation-guide.md">Implementation guide</a> · <a href="architecture-diagram.mmd">Architecture source</a> · <a href="../.github/workflows/ci.yml">Starter workflow</a></p></section>
+<footer>Portfolio starter project. Add sanitized CI run evidence after validating the workflow.</footer></main></body></html>
