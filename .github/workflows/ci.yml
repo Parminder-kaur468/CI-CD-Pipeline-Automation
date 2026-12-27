@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Validate required project files
+        run: |
+          test -f README.md
+          test -f docs/implementation-guide.md
+          test -f docs/architecture-diagram.mmd
+          echo "Required portfolio files are present."
+
+# Add language-specific lint, test, build and security scan steps when source
+# code is added. Pin Actions to reviewed commit SHAs for production workflows.
